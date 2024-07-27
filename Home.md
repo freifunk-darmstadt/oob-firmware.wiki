@@ -1,6 +1,7 @@
 # Installation
 
 Download the latest firmware version from the [releases page](https://github.com/freifunk-darmstadt/oob-firmware/releases).
+Take care the device does never start to stock firmware. Otherwise you coud run into problems.
 
 1. Turn off the GL.iNet Puli (Power LED has to be off)
 2. Turn on the device while pressing the reset button.
