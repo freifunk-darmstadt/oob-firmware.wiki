@@ -4,7 +4,7 @@ Download the latest firmware version from the [releases page](https://github.com
 
 1. Turn off the GL.iNet Puli (Power LED has to be off)
 2. Turn on the device while pressing the reset button.
-3. Release the power button. Keep the reset button pressed until the WiFi LED has blinked 5 times. Release after the 5th illumination.
+3. Release the power button. Keep the reset button pressed until the LAN LED has blinked 5 times. Release after the 5th illumination.
 4. Connect the LAN Port via Ethernet to a Notebook. Assign the Computer the IP-Address `192.168.1.10/24`
 5. Open the Recovery page in any browser at [http://192.168.1.1/](http://192.168.1.1/)
 6. Upload the factory-image and confirm the process.
