@@ -1,5 +1,7 @@
 # Installation
 
+Download the latest firmware version from the [releases page](https://github.com/freifunk-darmstadt/oob-firmware/releases).
+
 1. Turn off the GL.iNet Puli (Power LED has to be off)
 2. Turn on the device while pressing the reset button.
 3. Release the power button. Keep the reset button pressed until the WiFi LED has blinked 5 times. Release after the 5th illumination.
