@@ -19,3 +19,9 @@ Execute to synchronize the time using NTP exactly once. Used to set the system t
  - `ffda-notes [show]` - Show notes located on the device
  - `ffda-notes edit` - Edit device-notes using vi
  - `ffda-notes nano` - Edit device-notes using nano
+
+## ffda-geolocate
+
+Geolocates the device using WiFi networks in it's vicinity.
+
+This requires to set the API key with `uci set ffda-oob-firmware.geolocator.api_key='API_KEY'; uci commit`
