@@ -5,11 +5,19 @@ Download the latest firmware version from the [releases page](https://github.com
 1. Turn off the GL.iNet Puli (Power LED has to be off)
 2. Turn on the device while pressing the reset button.
 3. Release the power button. Keep the reset button pressed until the WiFi LED has blinked 5 times. Release after the 5th illumination.
-4. Connect the device via Ethernet to a Notebook. Assign the Computer the IP-Address `192.168.1.10/24`
+4. Connect the LAN Port via Ethernet to a Notebook. Assign the Computer the IP-Address `192.168.1.10/24`
 5. Open the Recovery page in any browser at [http://192.168.1.1/](http://192.168.1.1/)
 6. Upload the factory-image and confirm the process.
 
 The device will become reachable in the 1nce network roughly two minutes after the WWAN LED starts to illuminate.
+
+# Update
+
+To update the firmware on a device, the following steps are required:
+
+1. Download the sysupgrade image from the [releases page](https://github.com/freifunk-darmstadt/oob-firmware/releases).
+2. Transfer the image using scp to the device via the 1nce VPN: `scp -O -J root@oob.ffda.io <sysupgrade-image> root@<device-ip>:/tmp/image.bin`
+3. Start the sysupgrade: `ssh -J root@oob.ffda.io root@<device-ip> "sysupgrade /tmp/image.bin`
 
 # Tools
 ## ffda-oob-ntp
