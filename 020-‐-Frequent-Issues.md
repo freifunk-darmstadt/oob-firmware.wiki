@@ -3,16 +3,17 @@
 
 Modem might not be able to connect if GL.iNet Firmware was used prior.
 
-Open ´/dev/ttyUSB3´ with picocom and execute the nvrestore commands
-
-```
-AT+QCFG=“nvrestore”,0
-``` 
-
-if this doesn't work, try
+Open ´/dev/ttyUSB3´ with picocom and execute the QPRTPARA command
 
 ```
 AT+QPRTPARA=3
+```
+
+
+Alternative commands
+
+```
+AT+QCFG=“nvrestore”,0
 ```
 
 Source: https://forums.quectel.com/t/bg96-at-command-to-reset-non-volatile-settings-to-default/3358
