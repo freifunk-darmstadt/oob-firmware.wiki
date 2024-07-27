@@ -9,7 +9,7 @@ Download the latest firmware version from the [releases page](https://github.com
 5. Open the Recovery page in any browser at [http://192.168.1.1/](http://192.168.1.1/)
 6. Upload the factory-image and confirm the process.
 
-The device will become reachable in the 1nce network roughly two minutes after the WWAN LED starts to illuminate.
+The device will become reachable in the 1nce network roughly two minutes after the WWAN (3G/4G) LED starts to illuminate.
 
 # Update
 
