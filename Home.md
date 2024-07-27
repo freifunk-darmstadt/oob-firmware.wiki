@@ -17,7 +17,7 @@ To update the firmware on a device, the following steps are required:
 
 1. Download the sysupgrade image from the [releases page](https://github.com/freifunk-darmstadt/oob-firmware/releases).
 2. Transfer the image using scp to the device via the 1nce VPN: `scp -O -J root@oob.ffda.io <sysupgrade-image> root@<device-ip>:/tmp/image.bin`
-3. Start the sysupgrade: `ssh -J root@oob.ffda.io root@<device-ip> "sysupgrade /tmp/image.bin`
+3. Start the sysupgrade: `ssh -J root@oob.ffda.io root@<device-ip> "sysupgrade /tmp/image.bin"`
 
 # Tools
 ## ffda-oob-ntp
